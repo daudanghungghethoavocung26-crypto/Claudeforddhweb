@@ -1,0 +1,20 @@
+Foundation v1.0 -> v1.1; no files deleted.
+Core domain/storage/data/integrations unchanged.
+
+CAP_NHAT_GIAO_DIEN_V1_1.md
+CHANGELOG.md
+README.md
+docs/PROVENANCE.json
+docs/UI_REFRESH_V1_1.md
+docs/evidence/ui-refresh-check.log
+index.html
+package-lock.json
+package.json
+public/manifest.webmanifest
+src/app/App.tsx
+src/app/AppHeader.tsx
+src/app/HomeView.tsx
+src/app/Icon.tsx
+src/app/LearningView.tsx
+src/style.css
+tests/ui.test.tsx

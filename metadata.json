@@ -1,0 +1,5 @@
+{
+  "name": "Mr. Đậu Language",
+  "description": "Mr. Đậu Language — Hiểu sâu, nhớ lâu. Học ngoại ngữ qua những phiên học nhỏ, có mục tiêu.",
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

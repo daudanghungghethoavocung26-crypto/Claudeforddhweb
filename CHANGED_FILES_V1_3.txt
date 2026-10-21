@@ -1,0 +1,44 @@
+SỬA: AGENTS.md
+SỬA: BAT_DAU_GITHUB_DESKTOP.md
+SỬA: CAP_NHAT_GIAO_DIEN_V1_1.md
+SỬA: CHANGELOG.md
+SỬA: README.md
+XÓA: : UI_CHANGED_FILES.txt
+THÊM: : docs
+SỬA: package.json
+SỬA: public/_headers
+THÊM: public: icon-192.png
+THÊM: public: icon-512.png
+THÊM: public: icon-maskable-512.png
+SỬA: public/manifest.webmanifest
+SỬA: scripts/build-pwa.mjs
+SỬA: src/app/App.tsx
+SỬA: src/app/AppHeader.tsx
+THÊM: src/app: ContentView.tsx
+SỬA: src/app/HomeView.tsx
+SỬA: src/app/Icon.tsx
+SỬA: src/app/LearningView.tsx
+SỬA: src/app/LibraryView.tsx
+SỬA: src/app/ProgressView.tsx
+SỬA: src/app/ReviewView.tsx
+SỬA: src/app/SettingsView.tsx
+THÊM: src/app: download.ts
+THÊM: src/app: routes.ts
+THÊM: src: content
+SỬA: src/data/catalog.json
+SỬA: src/data/initial.ts
+THÊM: src/domain: answers.ts
+THÊM: src/domain: choices.ts
+THÊM: src/domain: dates.ts
+SỬA: src/domain/learning.ts
+SỬA: src/domain/model.ts
+THÊM: src/domain: random.ts
+SỬA: src/domain/scheduler.ts
+SỬA: src/storage/backup.ts
+SỬA: src/storage/repository.ts
+SỬA: src/style.css
+THÊM: tests: domain.test.ts
+THÊM: tests: import.test.ts
+SỬA: tests/navigation.test.tsx
+THÊM: tests: pwa.test.ts
+SỬA: tests/storage.test.ts

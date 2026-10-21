@@ -1,0 +1,496 @@
+{
+  "decks": [
+    {
+      "id": "deck-en-daily",
+      "title": "Những điều mỗi ngày",
+      "language": "en",
+      "description": "Từ vựng tiếng Anh quen thuộc trong sinh hoạt hàng ngày",
+      "cardCount": 6,
+      "kind": "vocab"
+    },
+    {
+      "id": "deck-en-lab",
+      "title": "Tiếng Anh phòng thí nghiệm",
+      "language": "en",
+      "description": "Thuật ngữ học thuật và nghiên cứu thực nghiệm",
+      "cardCount": 6,
+      "kind": "vocab"
+    },
+    {
+      "id": "deck-ko-basic",
+      "title": "Giao tiếp cơ bản",
+      "language": "ko",
+      "description": "Các biểu đạt tiếng Hàn thiết yếu cho người mới bắt đầu",
+      "cardCount": 6,
+      "kind": "vocab"
+    },
+    {
+      "id": "deck-ja-daily",
+      "title": "Đời sống thường nhật",
+      "language": "ja",
+      "description": "Từ vựng tiếng Nhật thông dụng trong đời sống",
+      "cardCount": 6,
+      "kind": "vocab"
+    },
+    {
+      "id": "deck-zh-travel",
+      "title": "Thương mại & du lịch",
+      "language": "zh",
+      "description": "Tiếng Trung giao tiếp sân bay, khách sạn và công việc",
+      "cardCount": 6,
+      "kind": "vocab"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card-en-daily-1",
+      "deckId": "deck-en-daily",
+      "language": "en",
+      "term": "commute",
+      "meaning": "đi làm hàng ngày",
+      "phonetic": "/kəˈmjuːt/",
+      "exampleSentence": "Her daily commute takes about forty minutes by train.",
+      "exampleTranslation": "Chuyến đi làm hàng ngày của cô ấy mất khoảng bốn mươi phút bằng tàu hỏa.",
+      "distractors": [
+        "du lịch nước ngoài",
+        "nghỉ cuối tuần",
+        "chuyển nhà"
+      ]
+    },
+    {
+      "id": "card-en-daily-2",
+      "deckId": "deck-en-daily",
+      "language": "en",
+      "term": "umbrella",
+      "meaning": "cái ô (cái dù)",
+      "phonetic": "/ʌmˈbrelə/",
+      "exampleSentence": "Don't forget your umbrella; the sky looks overcast.",
+      "exampleTranslation": "Đừng quên mang ô nhé; trời trông có vẻ âm u rồi đấy.",
+      "distractors": [
+        "áo mưa",
+        "kính râm",
+        "túi xách"
+      ]
+    },
+    {
+      "id": "card-en-daily-3",
+      "deckId": "deck-en-daily",
+      "language": "en",
+      "term": "neighbor",
+      "meaning": "người hàng xóm",
+      "phonetic": "/ˈneɪbər/",
+      "exampleSentence": "Our friendly neighbor always greets us every morning.",
+      "exampleTranslation": "Người hàng xóm thân thiện luôn chào chúng tôi mỗi sáng.",
+      "distractors": [
+        "đồng nghiệp",
+        "thầy giáo",
+        "khách hàng"
+      ]
+    },
+    {
+      "id": "card-en-daily-4",
+      "deckId": "deck-en-daily",
+      "language": "en",
+      "term": "groceries",
+      "meaning": "thực phẩm và đồ tạp hóa",
+      "phonetic": "/ˈɡroʊsəriz/",
+      "exampleSentence": "We need to pick up some groceries on our way home.",
+      "exampleTranslation": "Chúng ta cần mua một ít đồ tạp hóa trên đường về nhà.",
+      "distractors": [
+        "quần áo may mặc",
+        "đồ gia dụng điện tử",
+        "thuốc cảm cúm"
+      ]
+    },
+    {
+      "id": "card-en-daily-5",
+      "deckId": "deck-en-daily",
+      "language": "en",
+      "term": "recipe",
+      "meaning": "công thức nấu ăn",
+      "phonetic": "/ˈresəpi/",
+      "exampleSentence": "She followed the family recipe to make this noodle soup.",
+      "exampleTranslation": "Cô ấy làm theo công thức gia đình để nấu món súp mì này.",
+      "distractors": [
+        "hóa đơn mua hàng",
+        "thực đơn nhà hàng",
+        "bảng giá"
+      ]
+    },
+    {
+      "id": "card-en-daily-6",
+      "deckId": "deck-en-daily",
+      "language": "en",
+      "term": "punctual",
+      "meaning": "đúng giờ",
+      "phonetic": "/ˈpʌŋktʃuəl/",
+      "exampleSentence": "He is always punctual for meetings and appointments.",
+      "exampleTranslation": "Anh ấy luôn đúng giờ trong các cuộc họp và buổi hẹn.",
+      "distractors": [
+        "chăm chỉ",
+        "trung thực",
+        "lịch sự"
+      ]
+    },
+    {
+      "id": "card-en-lab-1",
+      "deckId": "deck-en-lab",
+      "language": "en",
+      "term": "hypothesis",
+      "meaning": "giả thuyết khoa học",
+      "phonetic": "/haɪˈpɑːθəsɪs/",
+      "exampleSentence": "The researcher proposed a new hypothesis based on preliminary observations.",
+      "exampleTranslation": "Nhà nghiên cứu đã đề xuất một giả thuyết mới dựa trên quan sát ban đầu.",
+      "distractors": [
+        "kết luận cuối cùng",
+        "báo cáo tài chính",
+        "quy trình kiểm tra"
+      ]
+    },
+    {
+      "id": "card-en-lab-2",
+      "deckId": "deck-en-lab",
+      "language": "en",
+      "term": "specimen",
+      "meaning": "mẫu vật nghiên cứu",
+      "phonetic": "/ˈspesɪmən/",
+      "exampleSentence": "Store the biological specimen in a sterile container at low temperature.",
+      "exampleTranslation": "Bảo quản mẫu vật sinh học trong hộp vô trùng ở nhiệt độ thấp.",
+      "distractors": [
+        "dụng cụ thủy tinh",
+        "kính hiển vi",
+        "hóa chất thử"
+      ]
+    },
+    {
+      "id": "card-en-lab-3",
+      "deckId": "deck-en-lab",
+      "language": "en",
+      "term": "microscope",
+      "meaning": "kính hiển vi",
+      "phonetic": "/ˈmaɪkrəskoʊp/",
+      "exampleSentence": "They examined the cellular structure carefully under the microscope.",
+      "exampleTranslation": "Họ quan sát cấu trúc tế bào cẩn thận dưới kính hiển vi.",
+      "distractors": [
+        "kính thiên văn",
+        "nhiệt kế điện tử",
+        "ống đong thủy tinh"
+      ]
+    },
+    {
+      "id": "card-en-lab-4",
+      "deckId": "deck-en-lab",
+      "language": "en",
+      "term": "variable",
+      "meaning": "biến số thực nghiệm",
+      "phonetic": "/ˈveriəbl/",
+      "exampleSentence": "Keep all variables constant except for the ambient temperature.",
+      "exampleTranslation": "Giữ tất cả các biến số không đổi ngoại trừ nhiệt độ môi trường.",
+      "distractors": [
+        "hằng số bất biến",
+        "sai số đo lường",
+        "giá trị trung bình"
+      ]
+    },
+    {
+      "id": "card-en-lab-5",
+      "deckId": "deck-en-lab",
+      "language": "en",
+      "term": "analysis",
+      "meaning": "phân tích dữ liệu",
+      "phonetic": "/əˈnæləsɪs/",
+      "exampleSentence": "The chemical analysis revealed traces of rare minerals.",
+      "exampleTranslation": "Phân tích hóa học đã phát hiện dấu vết của các khoáng chất hiếm.",
+      "distractors": [
+        "thu thập mẫu",
+        "tổng hợp báo cáo",
+        "phê duyệt đề tài"
+      ]
+    },
+    {
+      "id": "card-en-lab-6",
+      "deckId": "deck-en-lab",
+      "language": "en",
+      "term": "synthesis",
+      "meaning": "tổng hợp hợp chất",
+      "phonetic": "/ˈsɪnθəsɪs/",
+      "exampleSentence": "The team successfully completed the synthesis of the organic compound.",
+      "exampleTranslation": "Nhóm đã hoàn thành thành công việc tổng hợp hợp chất hữu cơ.",
+      "distractors": [
+        "phân tách nguyên tố",
+        "pha loãng dung dịch",
+        "nung chảy vật liệu"
+      ]
+    },
+    {
+      "id": "card-ko-basic-1",
+      "deckId": "deck-ko-basic",
+      "language": "ko",
+      "term": "안녕하세요",
+      "meaning": "xin chào",
+      "phonetic": "[annyeonghaseyo]",
+      "exampleSentence": "안녕하세요! 만나서 반갑습니다.",
+      "exampleTranslation": "Xin chào! Rất vui được gặp bạn.",
+      "distractors": [
+        "tạm biệt",
+        "cảm ơn",
+        "xin lỗi"
+      ]
+    },
+    {
+      "id": "card-ko-basic-2",
+      "deckId": "deck-ko-basic",
+      "language": "ko",
+      "term": "감사합니다",
+      "meaning": "cảm ơn nhiều",
+      "phonetic": "[gamsahamnida]",
+      "exampleSentence": "도와주셔서 진심으로 감사합니다.",
+      "exampleTranslation": "Chân thành cảm ơn bạn đã giúp đỡ.",
+      "distractors": [
+        "không có gì",
+        "hẹn gặp lại",
+        "xin thứ lỗi"
+      ]
+    },
+    {
+      "id": "card-ko-basic-3",
+      "deckId": "deck-ko-basic",
+      "language": "ko",
+      "term": "친구",
+      "meaning": "người bạn",
+      "phonetic": "[chingu]",
+      "exampleSentence": "주말에 친구와 함께 영화를 봤어요.",
+      "exampleTranslation": "Cuối tuần tôi đã đi xem phim cùng người bạn.",
+      "distractors": [
+        "gia đình",
+        "người quen",
+        "đồng nghiệp"
+      ]
+    },
+    {
+      "id": "card-ko-basic-4",
+      "deckId": "deck-ko-basic",
+      "language": "ko",
+      "term": "학교",
+      "meaning": "trường học",
+      "phonetic": "[hakgyo]",
+      "exampleSentence": "저는 매일 아침 여덟 시에 학교에 갑니다.",
+      "exampleTranslation": "Tôi đến trường vào lúc tám giờ mỗi sáng.",
+      "distractors": [
+        "bệnh viện",
+        "thư viện",
+        "công ty"
+      ]
+    },
+    {
+      "id": "card-ko-basic-5",
+      "deckId": "deck-ko-basic",
+      "language": "ko",
+      "term": "음식",
+      "meaning": "món ăn, thực phẩm",
+      "phonetic": "[eumsik]",
+      "exampleSentence": "한국 음식은 매콤하고 맛있습니다.",
+      "exampleTranslation": "Món ăn Hàn Quốc cay cay và rất ngon.",
+      "distractors": [
+        "nước giải khát",
+        "trái cây",
+        "quán cà phê"
+      ]
+    },
+    {
+      "id": "card-ko-basic-6",
+      "deckId": "deck-ko-basic",
+      "language": "ko",
+      "term": "물",
+      "meaning": "nước uống",
+      "phonetic": "[mul]",
+      "exampleSentence": "시원한 물 한 잔 주세요.",
+      "exampleTranslation": "Làm ơn cho tôi một ly nước mát.",
+      "distractors": [
+        "trà nóng",
+        "cà phê sữa",
+        "canh súp"
+      ]
+    },
+    {
+      "id": "card-ja-daily-1",
+      "deckId": "deck-ja-daily",
+      "language": "ja",
+      "term": "桜",
+      "meaning": "hoa anh đào",
+      "phonetic": "さくら (sakura)",
+      "exampleSentence": "春になると公園の桜がとても綺麗です。",
+      "exampleTranslation": "Vào mùa xuân hoa anh đào trong công viên rất đẹp.",
+      "distractors": [
+        "lá phong đỏ",
+        "hoa cúc vàng",
+        "cây tùng"
+      ]
+    },
+    {
+      "id": "card-ja-daily-2",
+      "deckId": "deck-ja-daily",
+      "language": "ja",
+      "term": "電車",
+      "meaning": "tàu điện",
+      "phonetic": "でんしゃ (densha)",
+      "exampleSentence": "毎朝満員電車に乗って通勤しています。",
+      "exampleTranslation": "Mỗi sáng tôi đều đi làm bằng tàu điện đông đúc.",
+      "distractors": [
+        "xe buýt",
+        "xe đạp",
+        "máy bay"
+      ]
+    },
+    {
+      "id": "card-ja-daily-3",
+      "deckId": "deck-ja-daily",
+      "language": "ja",
+      "term": "家族",
+      "meaning": "gia đình",
+      "phonetic": "かぞく (kazoku)",
+      "exampleSentence": "週末は家族と一緒に晩ご飯を食べます。",
+      "exampleTranslation": "Cuối tuần tôi ăn tối cùng gia đình.",
+      "distractors": [
+        "hàng xóm",
+        "bạn học",
+        "người yêu"
+      ]
+    },
+    {
+      "id": "card-ja-daily-4",
+      "deckId": "deck-ja-daily",
+      "language": "ja",
+      "term": "本",
+      "meaning": "cuốn sách",
+      "phonetic": "ほん (hon)",
+      "exampleSentence": "寝る前に少し本を読むのが日課です。",
+      "exampleTranslation": "Đọc một chút sách trước khi ngủ là thói quen hàng ngày.",
+      "distractors": [
+        "tờ báo",
+        "cuốn sổ tay",
+        "bức thư"
+      ]
+    },
+    {
+      "id": "card-ja-daily-5",
+      "deckId": "deck-ja-daily",
+      "language": "ja",
+      "term": "時間",
+      "meaning": "thời gian",
+      "phonetic": "じかん (jikan)",
+      "exampleSentence": "約束の時間に遅れないように気をつけてください。",
+      "exampleTranslation": "Hãy chú ý đừng đến muộn vào giờ hẹn nhé.",
+      "distractors": [
+        "địa điểm",
+        "khoảng cách",
+        "tốc độ"
+      ]
+    },
+    {
+      "id": "card-ja-daily-6",
+      "deckId": "deck-ja-daily",
+      "language": "ja",
+      "term": "旅",
+      "meaning": "chuyến du hành",
+      "phonetic": "たび (tabi)",
+      "exampleSentence": "一人で静かな山へ旅に出ました。",
+      "exampleTranslation": "Tôi đã lên đường cho một chuyến du hành yên tĩnh tới vùng núi.",
+      "distractors": [
+        "chuyến công tác",
+        "cuộc họp",
+        "kỳ thi"
+      ]
+    },
+    {
+      "id": "card-zh-travel-1",
+      "deckId": "deck-zh-travel",
+      "language": "zh",
+      "term": "你好",
+      "meaning": "chào bạn",
+      "phonetic": "nǐ hǎo",
+      "exampleSentence": "你好！很高兴认识你。",
+      "exampleTranslation": "Chào bạn! Rất vui được quen biết bạn.",
+      "distractors": [
+        "tạm biệt",
+        "không cần",
+        "xin lỗi"
+      ]
+    },
+    {
+      "id": "card-zh-travel-2",
+      "deckId": "deck-zh-travel",
+      "language": "zh",
+      "term": "机场",
+      "meaning": "sân bay",
+      "phonetic": "jīchǎng",
+      "exampleSentence": "请问去国际机场应该乘哪趟车？",
+      "exampleTranslation": "Xin hỏi đi tới sân bay quốc tế thì nên đón chuyến xe nào?",
+      "distractors": [
+        "ga tàu hỏa",
+        "bến xe buýt",
+        "bến phà"
+      ]
+    },
+    {
+      "id": "card-zh-travel-3",
+      "deckId": "deck-zh-travel",
+      "language": "zh",
+      "term": "市场",
+      "meaning": "chợ truyền thống / thị trường",
+      "phonetic": "shìchǎng",
+      "exampleSentence": "早晨的市场非常热闹，水果也很新鲜。",
+      "exampleTranslation": "Khu chợ buổi sáng rất nhộn nhịp, trái cây cũng rất tươi ngon.",
+      "distractors": [
+        "siêu thị lớn",
+        "trung tâm thương mại",
+        "cửa hàng tiện lợi"
+      ]
+    },
+    {
+      "id": "card-zh-travel-4",
+      "deckId": "deck-zh-travel",
+      "language": "zh",
+      "term": "商务",
+      "meaning": "thương mại, công vụ",
+      "phonetic": "shāngwù",
+      "exampleSentence": "这次去北京是为了参加一场重要的商务会议。",
+      "exampleTranslation": "Chuyến đi Bắc Kinh lần này là để tham dự một hội nghị thương mại quan trọng.",
+      "distractors": [
+        "du lịch nghỉ dưỡng",
+        "thăm gia đình",
+        "học ngoại ngữ"
+      ]
+    },
+    {
+      "id": "card-zh-travel-5",
+      "deckId": "deck-zh-travel",
+      "language": "zh",
+      "term": "朋友",
+      "meaning": "bạn bè bè bạn",
+      "phonetic": "péngyou",
+      "exampleSentence": "有朋自远方来，不亦乐乎。",
+      "exampleTranslation": "Có bạn từ phương xa tới thăm, chẳng phải vui lắm sao.",
+      "distractors": [
+        "khách thương gia",
+        "chủ nhà",
+        "hướng dẫn viên"
+      ]
+    },
+    {
+      "id": "card-zh-travel-6",
+      "deckId": "deck-zh-travel",
+      "language": "zh",
+      "term": "饭店",
+      "meaning": "khách sạn, nhà hàng",
+      "phonetic": "fàndiàn",
+      "exampleSentence": "我们在市中心预订了一家舒适的饭店。",
+      "exampleTranslation": "Chúng tôi đã đặt trước một khách sạn tiện nghi ở trung tâm thành phố.",
+      "distractors": [
+        "quán cà phê",
+        "bảo tàng",
+        "công viên"
+      ]
+    }
+  ]
+}
